@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@babylonjs/lite':
-        specifier: ^1.42.0
-        version: 1.42.0
+        specifier: ^1.43.1
+        version: 1.43.1
       '@material-design-icons/font':
         specifier: ^0.14.13
         version: 0.14.15
@@ -36,8 +36,8 @@ importers:
 
 packages:
 
-  '@babylonjs/lite@1.42.0':
-    resolution: {integrity: sha512-tSmDyxcQk7pj9PDL8n7h5zvqxHeXIr2ubqLAfWz/DnbSHIc6o6y2FtAq4q+UDaTTCHbOsWIhj16BnFzqm/nc0A==}
+  '@babylonjs/lite@1.43.1':
+    resolution: {integrity: sha512-3y2Mf7KO6NTRBBEP//QHlji/aVICT3BMsCLFDguPAZbZ7E9CRMANAHMpau9l0YiE7ycjmIguz3JNTpwrpVnRZA==}
     peerDependencies:
       '@babylonjs/havok': ^1.3.0
       '@webgpu/types': ^0.1.52
@@ -1317,7 +1317,7 @@ packages:
 
 snapshots:
 
-  '@babylonjs/lite@1.42.0':
+  '@babylonjs/lite@1.43.1':
     dependencies:
       '@types/webxr': 0.5.24
 
